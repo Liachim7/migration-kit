@@ -1,0 +1,7 @@
+@import url("noctalia.css");
+@import url("noctalia-extensions.css");
+
+*, window, window.csd, decoration, dialog, messagedialog, headerbar, button, entry, popover, .card {
+    border-radius: 0px !important;
+}
+@import 'colors.css';

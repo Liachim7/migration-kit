@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Launch oniri if it is installed; otherwise do nothing.
+# Keeps Niri's startup quiet on machines without the optional binary.
+set -u
+if [ -x "$HOME/.local/bin/oniri" ]; then
+    exec "$HOME/.local/bin/oniri" "$@"
+fi
+if command -v oniri >/dev/null 2>&1; then
+    exec oniri "$@"
+fi
+exit 0

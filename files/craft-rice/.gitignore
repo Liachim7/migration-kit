@@ -1,0 +1,11 @@
+# craft-rice
+
+# Logs, editor droppings, Python bytecode
+*.log
+*.swp
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local test output
+tests/tmp/
