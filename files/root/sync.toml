@@ -1,0 +1,48 @@
+# noctalia-greeter sync.toml (UI + Sync; not managed by Nix)
+# [session] last, [session.power] suspend/reboot/shutdown, [[session.actions]] action/command/label/glyph
+# [appearance] scheme, theme_mode, corner_radius_scale, font_family
+# [appearance.palette] full color role table, [appearance.wallpaper]/[appearance.wallpapers.<connector>]
+# [output] layout/transforms/scales
+
+[appearance]
+corner_radius_scale = 0.0
+font_family = "Monocraft"
+scheme = "Synced"
+theme_mode = "dark"
+
+    [appearance.palette]
+    error = "#FFB4AB"
+    hover = "#C5AA3A"
+    on_error = "#690005"
+    on_hover = "#4C3F00"
+    on_primary = "#5D1900"
+    on_secondary = "#5D1900"
+    on_surface = "#F9DDD4"
+    on_surface_variant = "#E3BFB3"
+    on_tertiary = "#3A3000"
+    outline = "#5B4138"
+    primary = "#FFB59D"
+    secondary = "#FFB59D"
+    shadow = "#000000"
+    surface = "#1E100B"
+    surface_variant = "#2B1C17"
+    tertiary = "#E2C553"
+
+    [appearance.wallpaper]
+    fill_mode = "crop"
+    path = "/var/lib/noctalia-greeter/wallpaper.png"
+
+    [appearance.wallpapers.HDMI-A-1]
+    fill_mode = "crop"
+    path = "/var/lib/noctalia-greeter/wallpaper-HDMI-A-1.jpg"
+
+    [appearance.wallpapers.eDP-1]
+    fill_mode = "crop"
+    path = "/var/lib/noctalia-greeter/wallpaper-eDP-1.png"
+
+[output]
+scales = "eDP-1:1.250"
+transforms = "eDP-1:normal"
+
+[session]
+last = "Niri"
