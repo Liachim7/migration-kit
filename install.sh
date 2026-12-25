@@ -66,6 +66,10 @@ else
 fi
 
 echo '== 2/3 конфиги и ресурсы =='
+# Замена путей /home/liachim → $HOME в конфигах (для другого имени пользователя)
+if [ "$HOME" != "/home/liachim" ]; then
+    grep -rl '/home/liachim' files/.config | xargs -r sed -i "s|/home/liachim|$HOME|g"
+fi
 cp -a files/.config/. "$HOME/.config/"
 mkdir -p "$HOME/.local/share/icons" "$HOME/.local/share/backgrounds" \
          "$HOME/.local/share/fonts" "$HOME/.local/bin"
